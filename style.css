@@ -1,0 +1,146 @@
+body {
+  
+  background-image: url(natural.png);
+  background-repeat:no-repeat;
+  background-size: 1922px;
+   
+}
+
+ h1{
+  color: #aa4c04;
+}
+
+.decorative-line {
+    background-image: linear-gradient(var(--line-color), var(--line-color));
+    background-repeat: no-repeat;
+    background-size: 100% var(--line-height);
+    background-position: 0 center;
+    padding: 60px;
+}
+
+.my-element {
+    background-image: linear-gradient(
+        to right,
+        #aa4c04,
+        rgb(255, 255, 255) 35%,
+        white 65%,
+        #aa4c04
+    );
+    background-repeat: no-repeat;
+    background-size: 100% 2px;
+    background-position: 0 center;
+}
+
+ul li {
+
+    float: left;
+    margin: 10px;
+    list-style-type: none;
+    padding: 0;
+    overflow: hidden;
+    color: #9b4401; 
+}
+
+li a {
+    font-style: italic;
+    font-size: large;
+    text-decoration: none;
+    color:  #9b4401;
+    margin: 10px;
+    text-align: center;
+}
+
+
+.hala {
+   float: left;
+   clip-path: circle(45%);
+   shape-outside: circle(50%);
+   margin-left: 20px;
+   margin-top: 1px;
+   padding-top: 5px;
+}
+
+.text {
+  font-style: italic; 
+  margin: 30px; 
+  margin-left: 10px;
+  font-weight: lighter;
+  color: rgb(15, 12, 12);
+ 
+}
+
+.header{
+  margin-top: 20px;
+  margin-left: 40px;
+  display: inline-block;
+  width: 40%;
+}
+
+
+.box { 
+  float: right;
+  padding-right: 130px;
+  width:65px;
+  text-align: right;  
+  margin-right: 45px;
+  margin-top: 25px;
+  color: #aa4c04;
+  font-style: italic;
+}
+  
+.cat {
+  float: right;
+  margin: 30px;
+  margin-top: 1px;
+  position: relative; top: -250px; 
+ 
+}
+
+
+.circle {
+  padding-bottom: 20px;
+  background: burlywood;
+  color: rgb(15, 12, 12);
+  float: left;
+  width: 150px;
+  height: 150px;
+  font-style: italic;
+  justify-content: center;
+  align-items: left;
+  border-radius: 100%;
+  text-align: center;
+  margin-top: 15px;
+  margin-bottom: 30px;
+  
+}
+
+.circle1 {
+  padding-top: 20px;
+  background:burlywood;
+  color: rgb(10, 9, 9);
+  float: left;
+  width: 150px;
+  height: 150px;
+  font-style: italic;
+  justify-content: center;
+  align-items: left;
+  border-radius: 100%;
+  text-align: center;
+  margin-left: 30px;
+  margin-top: 15px;
+  margin-bottom: 30px;
+}
+
+.contact {
+
+  font-style: italic;  
+  float: left;
+  margin: 0 3.5%;
+  width: 23%;
+  padding-bottom: 10px;
+
+}
+
+
+
+
